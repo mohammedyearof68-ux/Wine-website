@@ -1,0 +1,25 @@
+- [x] Font family
+- [x] External css (create a .css file write the style there and then connect the file with html)
+- [x] Basic to medium Flexbox
+- [x] Position
+- [x] Comments
+- [x] Lists
+- [x] Display
+- [x] Overflow
+- [x] Impotant
+- [x] Rounded corners
+- [x] Object fit
+- [x] Media queries
+
+==========================
+- [x] Create a web deisgn using html css
+- [] Learn about that is software documentation
+- [] What is git 
+- [] Basic commands of git 
+- [] what is git hub
+- [] how to use basic commands of terminal     
+organize html
+external css
+media queries
+add multiple html folders together
+add the current project in git
